@@ -5,7 +5,7 @@ inherit cmake
 
 DESCRIPTION="RIME (Rime Input Method Engine) core library"
 HOMEPAGE="https://rime.im/ https://github.com/rime/librime"
-SRC_URI="https://github.com/rime/librime/tarball/491793fed20e0fbcbcc29ade23348e3f12391f6f -> librime-1.18.0-491793f.tar.gz"
+SRC_URI="https://github.com/rime/librime/tarball/aca772d993f3cf6a5f51e1db03e33cfa1b58cd93 -> librime-1.19.0-aca772d.tar.gz"
 
 LICENSE="BSD"
 SLOT="0/1-${PV}"

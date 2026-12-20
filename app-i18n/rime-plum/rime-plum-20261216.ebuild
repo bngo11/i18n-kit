@@ -7,15 +7,15 @@ inherit user
 DESCRIPTION="Rime configuration manager and input schema repository"
 HOMEPAGE="https://rime.im/ https://github.com/rime/plum"
 SRC_URI="
-	https://github.com/rime/plum/archive/b1be1969f914cc005add4090631b855db00c2591.tar.gz -> rime-plum-20260508.tar.gz
-	https://github.com/rime/rime-bopomofo/archive/6085c9a38a4a728047862b33d67eee18aa86f3b9.tar.gz -> bopomofo.tar.gz
-	https://github.com/rime/rime-cangjie/archive/fcb3d7dd94ac1304663d575727d24d8107f6b082.tar.gz -> cangjie.tar.gz
-	https://github.com/rime/rime-essay/archive/d95eeae056df429ecf993038c325a216f0b28c5b.tar.gz -> essay.tar.gz
-	https://github.com/rime/rime-luna-pinyin/archive/84685a7e7793e43278ca29368977b79d74d37a03.tar.gz -> luna-pinyin.tar.gz
-	https://github.com/rime/rime-prelude/archive/082425ea0684bca36474415d4a0e8db9b016487e.tar.gz -> prelude.tar.gz
-	https://github.com/rime/rime-quick/archive/207d1efcc0dc9574510b61be861544edcf993736.tar.gz -> quick.tar.gz
-	https://github.com/rime/rime-stroke/archive/1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48.tar.gz -> stroke.tar.gz
-	https://github.com/rime/rime-terra-pinyin/archive/723e51bc266cf9464530c1ddedb856aa18e3da34.tar.gz -> terra-pinyin.tar.gz"
+	https://github.com/rime/plum/archive/29c04710406b1bb6be0c7c49ac19fbcc0dbbdbc2.tar.gz -> rime-plum-20261216.tar.gz
+	https://github.com/rime/rime-bopomofo/archive/03edcf12bc5bcabf79a876eefc849943e8323eda.tar.gz -> bopomofo.tar.gz
+	https://github.com/rime/rime-cangjie/archive/09f8650c378229eeeb720f8e4a00eccb36175382.tar.gz -> cangjie.tar.gz
+	https://github.com/rime/rime-essay/archive/231c194e114d0cdd33cb8efb436d31faac55b8bc.tar.gz -> essay.tar.gz
+	https://github.com/rime/rime-luna-pinyin/archive/f37b542c8cc41e79682e5e3040154ce6e3f17ff8.tar.gz -> luna-pinyin.tar.gz
+	https://github.com/rime/rime-prelude/archive/f84155789a78912f7b7dada7549618a7146345b7.tar.gz -> prelude.tar.gz
+	https://github.com/rime/rime-quick/archive/b398117c9bd6c844a3ba9eda19a5ce97308e7d75.tar.gz -> quick.tar.gz
+	https://github.com/rime/rime-stroke/archive/f82e1d854e8bed022a743e6bbdeb798b6193ce07.tar.gz -> stroke.tar.gz
+	https://github.com/rime/rime-terra-pinyin/archive/9883eb491ee51be286767c48999a47b6749fdba6.tar.gz -> terra-pinyin.tar.gz"
 
 LICENSE="GPL-3 LGPL-3"
 SLOT="0"
