@@ -1,0 +1,14 @@
+BDEPEND=sys-devel/gettext virtual/pkgconfig
+DEFINED_PHASES=configure postinst postrm preinst prepare
+DEPEND=app-i18n/ibus dev-libs/m17n-lib gtk? ( x11-libs/gtk+:3 ) nls? ( virtual/libintl ) dev-util/desktop-file-utils x11-misc/shared-mime-info
+DESCRIPTION=M17N engine for IBus
+EAPI=7
+HOMEPAGE=https://github.com/ibus/ibus/wiki
+IUSE=gtk nls
+KEYWORDS=*
+LICENSE=GPL-2+
+RDEPEND=app-i18n/ibus dev-libs/m17n-lib gtk? ( x11-libs/gtk+:3 ) nls? ( virtual/libintl ) >=dev-db/m17n-db-1.7
+SLOT=0
+SRC_URI=https://github.com/ibus/ibus-m17n/releases/download/1.4.43/ibus-m17n-1.4.43.tar.gz -> ibus-m17n-1.4.43.tar.gz
+_eclasses_=gnome3-utils	4fc9b7af2e6fc1fe43b8572ff69683cc	xdg	ebab6c5495b71dbdc738843dbc97b71e	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=433d7b48680252dbcb3b9d023209c471

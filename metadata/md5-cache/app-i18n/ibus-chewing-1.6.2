@@ -1,0 +1,14 @@
+BDEPEND=dev-util/cmake-fedora virtual/pkgconfig nls? ( sys-devel/gettext ) sys-devel/make dev-util/cmake test? ( !prefix? ( x11-base/xorg-server[xvfb] ) x11-apps/xhost )
+DEFINED_PHASES=compile configure install postinst postrm preinst prepare test unpack
+DEPEND=app-i18n/ibus app-i18n/libchewing dev-libs/glib:2 x11-libs/gtk+:3 x11-libs/libX11 gconf? ( gnome-base/gconf ) nls? ( virtual/libintl )
+DESCRIPTION=Chinese Chewing engine for IBus, provides intelligent Zhuyin(BoPoMoFo) support
+EAPI=7
+HOMEPAGE=https://github.com/ibus/ibus/wiki
+IUSE=gconf nls test
+KEYWORDS=*
+LICENSE=GPL-2+
+RDEPEND=app-i18n/ibus app-i18n/libchewing dev-libs/glib:2 x11-libs/gtk+:3 x11-libs/libX11 gconf? ( gnome-base/gconf ) nls? ( virtual/libintl )
+SLOT=0
+SRC_URI=https://github.com/definite/ibus-chewing/tarball/f82342483341068101d4f8116bd4e8f3b322f220 -> ibus-chewing-1.6.2-f823424.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	gnome3-utils	4fc9b7af2e6fc1fe43b8572ff69683cc	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	vcs-snapshot	b1abf460a493fc59ebb25de0df3f09dd	virtualx	401b718cc14d43a5a7fbe062c4851ba5	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=d567a2c049553660ab0a9ca81933cb57

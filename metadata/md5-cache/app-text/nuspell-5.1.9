@@ -1,0 +1,15 @@
+BDEPEND=dev-util/ninja dev-util/cmake
+DEFINED_PHASES=compile configure install postinst prepare test unpack
+DEPEND=>=dev-libs/icu-60 doc? ( app-text/pandoc ) test? ( <dev-cpp/catch-3:0 )
+DESCRIPTION=Spell checker library and CLI for complex natural languages
+EAPI=7
+HOMEPAGE=https://nuspell.github.io/ https://github.com/nuspell/nuspell
+IUSE=doc test
+KEYWORDS=*
+LICENSE=LGPL-3+
+RDEPEND=>=dev-libs/icu-60
+RESTRICT=!test? ( test )
+SLOT=0/5
+SRC_URI=https://github.com/nuspell/nuspell/tarball/3d6a45074549fe22eec56a05256d386926f1bebd -> nuspell-5.1.9-3d6a450.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=bd4bcca57506413f2460431fa291580a

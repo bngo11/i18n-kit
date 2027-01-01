@@ -1,0 +1,15 @@
+BDEPEND=virtual/pkgconfig >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare
+DEPEND=dev-db/sqlite:3 test? ( sys-libs/ncurses )
+DESCRIPTION=Intelligent phonetic (Zhuyin/Bopomofo) input method library
+EAPI=7
+HOMEPAGE=http://chewing.im/ https://github.com/chewing/libchewing
+IUSE=static-libs test
+KEYWORDS=*
+LICENSE=LGPL-2.1
+RDEPEND=dev-db/sqlite:3
+RESTRICT=!test? ( test )
+SLOT=0/3
+SRC_URI=https://github.com/chewing/libchewing/releases/download/v0.12.0/libchewing-0.12.0.tar.zst -> libchewing-0.12.0.tar.zst
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=6f3e11cef768b4cfd647fd9a021659a8
